@@ -1,4 +1,4 @@
-### getPricesFromFile
+### Function
 
 Parameters: file_path (type **string**)
 
