@@ -2,7 +2,7 @@ Welcome to the market-reconstruction wiki!
 
 I'll try to use the wiki for detailed documentation on the code and description of the whole process.
 
-The core basis for this work is the article **A process-reconstruction analysis of market fluctuations** ([arXiv:cond-mat/0102301](http://arxiv.org/abs/cond-mat/0102301)). As explained in the _README.md_ file, this is part of my master's thesis in Economics.
+The core basis for this work is the article **A process-reconstruction analysis of market fluctuations** ([arXiv:cond-mat/0102301](http://arxiv.org/abs/cond-mat/0102301)). As explained in the `README.md` file, this is part of my master's thesis in Economics.
 
 Data source are the daily historical market prices obtained at [Yahoo! Finance](http://finance.yahoo.com/).
 
