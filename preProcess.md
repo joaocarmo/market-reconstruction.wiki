@@ -1,4 +1,4 @@
-### preProcess
+### Function
 
 Parameters: t (type **vector**), Prc (type **vector**), n (type **number**)
 
