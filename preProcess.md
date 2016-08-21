@@ -1,8 +1,8 @@
 ### Function
 
-Parameters: t (type **vector**), Prc (type **vector**), n (type **number**)
+Parameters: Time (type **vector**), DetrendedPrices (type **vector**), nthDegreeFit (type **number**)
 
-Returns: Time (type **vector**), Prices (type **vector**), err (type **number**)
+Returns: Time (type **vector**), Prices (type **vector**), Error (type **number**)
 
 Takes the raw data from the source (time and price) and finds the best `nth-polynomial` fit, then it uses that to detrend and rescale the data using `Equation 1`. If _n_ is not supplied as a parameter, then it defaults to 7.
 
