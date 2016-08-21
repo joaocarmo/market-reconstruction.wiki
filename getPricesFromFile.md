@@ -1,8 +1,12 @@
 ### Function
 
+---
+
 Parameters: file_path (type **string**)
 
 Returns: Time (type **array**), Prices (type **array**), Error (type **number**)
+
+---
 
 Reads the file specified in _file\_path_ and outputs its contents into _Time_ and _Prices_. If an error occurs, _Error_ is returned with a value of 1. If the read operation is successful, then _Error_ returns with a value of 0.
 
