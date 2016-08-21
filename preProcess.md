@@ -1,6 +1,6 @@
 ### Function
 
-Parameters: Time (type **vector**), DetrendedPrices (type **vector**), nthDegreeFit (type **number**)
+Parameters: Time (type **vector**), DetrendedPrices (type **vector**), n-thDegreeFit (type **number**)
 
 Returns: Time (type **vector**), Prices (type **vector**), Error (type **number**)
 
