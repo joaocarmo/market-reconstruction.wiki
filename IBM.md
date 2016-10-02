@@ -9,3 +9,5 @@ International Business Machines Corporation (IBM)
 ---
 
 Source: [Yahoo! Finance](https://finance.yahoo.com/quote/IBM?p=IBM)
+
+Results: [Full analysis](https://github.com/joaocarmo/market-reconstruction/tree/master/Applications/IBM)
