@@ -8,4 +8,4 @@ Returns: ForecastedPrices (type ***array***), Error (type ***number***)
 
 ---
 
-This is one of the most important functions. It takes in the _OriginalPrices_ vector coded with the `codify` function and uses it together with the _Markov_ probability matrix computed with the `markovMatrix` function. It outputs a new array of _ForecastedPrices_. The Markov matrix must be a square `NxN` matrix and the function needs exactly 2 arguments to execute, otherwise _Error_ will return 1.
+This is one of the most important functions. It takes in the _OriginalPrices_ vector coded with the [codify](/joaocarmo/market-reconstruction/wiki/codify) function and uses it together with the _Markov_ probability matrix computed with the [markovMatrix](/joaocarmo/market-reconstruction/wiki/markovMatrix) function. It outputs a new array of _ForecastedPrices_. The Markov matrix must be a square `NxN` matrix and the function needs exactly 2 arguments to execute, otherwise _Error_ will return 1.
