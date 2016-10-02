@@ -2,9 +2,9 @@
 
 ---
 
-Parameters:
+Parameters: Markov (type ***array***)
 
-Returns:
+Returns: AccMarkov (type ***array***)
 
 ---
 
