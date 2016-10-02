@@ -2,7 +2,7 @@
 
 ---
 
-Parameters: Time (type **array**), DetrendedPrices (type **array**), n-thDegreeFit (type **number**)
+Parameters: Time (type **array**), Prices (type **array**), n-thDegreeFit (type **number**)
 
 Returns: Time (type **array**), Prices (type **array**), Error (type **number**)
 
