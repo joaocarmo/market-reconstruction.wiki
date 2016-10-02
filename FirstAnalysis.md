@@ -1,6 +1,6 @@
 ### Script
 
-This script provides a first analysis on the input data.
+This script provides a first analysis on the input data. To be complemented with the [SecondAnalysis](/joaocarmo/market-reconstruction/wiki/SecondAnalysis).
 
 #### Plots
 * Prices over time (raw data)
