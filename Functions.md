@@ -1,3 +1,4 @@
+* [calcBlockErrors](/joaocarmo/market-reconstruction/wiki/calcBlockErrors)
 * [chiOfS](/joaocarmo/market-reconstruction/wiki/chiOfS)
 * [codify](/joaocarmo/market-reconstruction/wiki/codify)
 * [correlate](/joaocarmo/market-reconstruction/wiki/correlate)
