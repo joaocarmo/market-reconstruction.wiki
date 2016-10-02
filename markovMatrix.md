@@ -2,7 +2,7 @@
 
 ---
 
-Parameters: CodedReturns (type ***array**)
+Parameters: CodedReturns (type ***array***)
 
 Returns: Markov (type ***array***)
 
