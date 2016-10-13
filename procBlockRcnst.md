@@ -2,9 +2,9 @@
 
 ---
 
-Parameters: FirstSequence (type ***array***), SecondSequence (type ***array***), K (type ***number***)
+Parameters: FirstSequence (type ***array***), SecondSequence (type ***array***), K (type ***number***), Alphabet (type ***number***)
 
-Returns: Forecast (type ***array***), Error (type ***number***)
+Returns: Forecast (type ***array***), RandomForecast (type ***array***), Error (type ***number***)
 
 ---
 
