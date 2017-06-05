@@ -21,6 +21,7 @@
 * [procBlockRcnst](/joaocarmo/market-reconstruction/wiki/procBlockRcnst)
 * [procRcnst](/joaocarmo/market-reconstruction/wiki/procRcnst)
 * [trueRand](/joaocarmo/market-reconstruction/wiki/trueRand)
+* [writeErrorsToFile](/joaocarmo/market-reconstruction/wiki/writeErrorsToFile)
 * [writeToFile](/joaocarmo/market-reconstruction/wiki/writeToFile)
 
 [Scripts](/joaocarmo/market-reconstruction/wiki/Scripts)
