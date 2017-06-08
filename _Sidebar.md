@@ -20,13 +20,16 @@
 * [preProcess](/joaocarmo/market-reconstruction/wiki/preProcess)
 * [procBlockRcnst](/joaocarmo/market-reconstruction/wiki/procBlockRcnst)
 * [procRcnst](/joaocarmo/market-reconstruction/wiki/procRcnst)
+* [returnsToPrices](/joaocarmo/market-reconstruction/wiki/returnsToPrices)
 * [trueRand](/joaocarmo/market-reconstruction/wiki/trueRand)
+* [uncodify](/joaocarmo/market-reconstruction/wiki/uncodify)
 * [writeErrorsToFile](/joaocarmo/market-reconstruction/wiki/writeErrorsToFile)
 * [writeToFile](/joaocarmo/market-reconstruction/wiki/writeToFile)
 
 [Scripts](/joaocarmo/market-reconstruction/wiki/Scripts)
 * [BlockReconst](/joaocarmo/market-reconstruction/wiki/BlockReconst)
 * [FirstAnalysis](/joaocarmo/market-reconstruction/wiki/FirstAnalysis)
+* [PredictTheFuture](/joaocarmo/market-reconstruction/wiki/PredictTheFuture)
 * [RunTheReconst](/joaocarmo/market-reconstruction/wiki/RunTheReconst)
 * [SecondAnalysis](/joaocarmo/market-reconstruction/wiki/SecondAnalysis)
 
