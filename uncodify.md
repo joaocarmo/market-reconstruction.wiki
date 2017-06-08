@@ -2,9 +2,9 @@
 
 ---
 
-Parameters: CodedReturns (type ***array***), Returns (type ***number***)
+Parameters: CodedReturns (type ***array***), Returns (type ***array***)
 
-Returns: UnodedReturns (type ***array***)
+Returns: UncodedReturns (type ***array***)
 
 ---
 
