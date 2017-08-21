@@ -4,7 +4,7 @@
 
 Parameters: Time (type **array**), Returns (type **array**), n-days (type **number**)
 
-Returns: Time (type **array**), Volatility (type **array**), AccumulatedVolatility (type **array**), Error (type **number**)
+Returns: Time (type **array**), Volatility (type **array**), Error (type **number**)
 
 ---
 
