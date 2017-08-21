@@ -1,6 +1,7 @@
 [Home](/joaocarmo/market-reconstruction/wiki)
 
 [Functions](/joaocarmo/market-reconstruction/wiki/Functions)
+* [accVol](/joaocarmo/market-reconstruction/wiki/accVol)
 * [calcBlockErrors](/joaocarmo/market-reconstruction/wiki/calcBlockErrors)
 * [chiOfS](/joaocarmo/market-reconstruction/wiki/chiOfS)
 * [codify](/joaocarmo/market-reconstruction/wiki/codify)
